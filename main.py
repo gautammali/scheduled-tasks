@@ -3,8 +3,8 @@ import datetime as dt
 import random
 import smtplib
 
-my_email = os.getenv('MY_EMAIL')
-app_password = os.getenv("APP_PASSWORD")
+my_email = os.environ.get('MY_EMAIL')
+app_password = os.environ.get("APP_PASSWORD")
 
 def update_birthday_csv():
     birthday_dict = {
