@@ -8,6 +8,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 my_email = os.environ.get('MY_EMAIL')
+print(my_email)
 app_password = os.environ.get("APP_PASSWORD")
 
 def update_birthday_csv():
