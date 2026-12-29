@@ -2,6 +2,10 @@ import pandas as pd
 import datetime as dt
 import random
 import smtplib
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
 
 my_email = os.environ.get('MY_EMAIL')
 app_password = os.environ.get("APP_PASSWORD")
